@@ -6,7 +6,7 @@ Most of my repositories are private because they are live products. The links be
 
 ## What I'm building
 
-**[Mīzan](https://www.mizan.exchange)**: Screen the accounts you already own. Mīzan connects to your existing brokerage accounts, checks the holdings against published AAOIFI criteria, and does the zakat and purification math.
+**[Mīzan](https://app.mizan.exchange)**: Screen the accounts you already own. Mīzan connects to your existing brokerage accounts, checks the holdings against published AAOIFI criteria, and does the zakat and purification math.
 `React` `Node` `Supabase` `SnapTrade` `Plaid` `Claude`
 
 **[ARIA](https://aria-intelligence.app)**: Research workspace for private equity deal teams. It produces cited portfolio briefs and IC memos, drawing on SEC filings and live web research, and watches companies for new signals.
